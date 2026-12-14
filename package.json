@@ -18,15 +18,15 @@
         }
     ],
     "devDependencies": {
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "@types/validator": "^13.15.11",
         "typescript": "^7.0.2",
         "vitest": "^5.1.2",
-        "wrangler": "^4.171.0"
+        "wrangler": "^4.173.1"
     },
     "dependencies": {
         "cidr-tools": "^13.0.4",
-        "hono": "^4.13.23",
+        "hono": "^5.0.1",
         "moment": "^2.31.0",
         "tld-extract": "^2.1.0",
         "validator": "^13.15.35"
